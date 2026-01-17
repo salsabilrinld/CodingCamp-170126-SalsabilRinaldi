@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Creato Display', sans-serif;
+  background: #f5f7fb;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Bootzy TM';
+  font-weight: bold;
+}
+
+.logo img {
+  height: 40px;
+}
+
+.nav-menu a {
+  text-decoration: none;   
+  color: black;            
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.nav-menu a:hover {
+  color: #4f46e5;          
+}
+
+.welcome {
+  padding: 60px 40px;
+  background-image: url("./wp.jpg");
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.welcome-text {
+  max-width: 50%;
+}
+
+.welcome img {
+  max-width: 850px;  
+  width: 100%;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+
+.hero h1 {
+  margin-bottom: 10px;
+}
+
+.hq {
+  padding: 40px;
+  font-weight: bold;
+}
+
+.cities {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.city-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  width: 150px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.city img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;   /* CIRCLE */
+  object-fit: cover;
+  border: 2px solid #ddd;
+  margin-bottom: 10px;
+}
+
+.message {
+  padding: 40px;
+}
+
+.message-container {
+  max-width: 400px;   
+  margin: 0 auto;     
+  display: flex;
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  width: 100%;
+  max-width: 360px;   
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+.result {
+  font-size: 14px;
+}
+
+footer {
+  background: white;
+  padding: 15px 40px;
+  text-align: right;
+  font-size: 14px;
+  box-shadow: 0 -2px 8px rgba(0,0,0,0.05);
+}
